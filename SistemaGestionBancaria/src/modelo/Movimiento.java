@@ -10,7 +10,8 @@ import java.time.LocalDateTime;
  * @author maria
  */
 public class Movimiento {
-     private int idMovimiento;
+
+    private int idMovimiento;
     private Integer cuentaOrigen;
     private Integer cuentaDestino;
     private String tipo;
@@ -18,6 +19,8 @@ public class Movimiento {
     private LocalDateTime fecha;
     private String estado;
     private String detalle;
+    private String numeroOrigen;
+    private String numeroDestino;
 
     public Movimiento(int idMovimiento, Integer cuentaOrigen,
             Integer cuentaDestino, String tipo, BigDecimal monto,
@@ -63,6 +66,22 @@ public class Movimiento {
 
     public String getDetalle() {
         return detalle;
+    }
+
+    public String getNumeroOrigen() {
+        return numeroOrigen;
+    }
+
+    public void setNumeroOrigen(String numeroOrigen) {
+        this.numeroOrigen = numeroOrigen;
+    }
+
+    public String getNumeroDestino() {
+        return numeroDestino;
+    }
+
+    public void setNumeroDestino(String numeroDestino) {
+        this.numeroDestino = numeroDestino;
     }
 
     @Override
