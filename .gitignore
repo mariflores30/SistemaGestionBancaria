@@ -65,3 +65,4 @@ $RECYCLE.BIN/
 !lib/*.jar
 # End of https://www.toptal.com/developers/gitignore/api/windows,java,netbeans
 sistema_bancario.sql
+!SistemaGestionBancaria/lib/mariadb-java-client-4.0.0.jar
