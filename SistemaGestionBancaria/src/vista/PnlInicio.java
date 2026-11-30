@@ -31,7 +31,7 @@ public class PnlInicio extends javax.swing.JPanel {
         PnlInicio = new javax.swing.JPanel();
         lblBienvenida = new javax.swing.JLabel();
         lblDescripcion = new javax.swing.JLabel();
-        lblicono = new javax.swing.JLabel();
+        jLabel1 = new javax.swing.JLabel();
 
         jTable1.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
@@ -57,7 +57,7 @@ public class PnlInicio extends javax.swing.JPanel {
         lblDescripcion.setForeground(new java.awt.Color(100, 116, 139));
         lblDescripcion.setText("Seleccione un módulo para comenzar");
 
-        lblicono.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/banco_90.png"))); // NOI18N
+        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/banco_90.png"))); // NOI18N
 
         javax.swing.GroupLayout PnlInicioLayout = new javax.swing.GroupLayout(PnlInicio);
         PnlInicio.setLayout(PnlInicioLayout);
@@ -71,19 +71,19 @@ public class PnlInicio extends javax.swing.JPanel {
                 .addContainerGap(167, Short.MAX_VALUE))
             .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, PnlInicioLayout.createSequentialGroup()
                 .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(lblicono)
-                .addGap(252, 252, 252))
+                .addComponent(jLabel1)
+                .addGap(255, 255, 255))
         );
         PnlInicioLayout.setVerticalGroup(
             PnlInicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
             .addGroup(PnlInicioLayout.createSequentialGroup()
-                .addGap(42, 42, 42)
-                .addComponent(lblicono)
-                .addGap(18, 18, 18)
+                .addGap(70, 70, 70)
+                .addComponent(jLabel1)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(lblBienvenida)
                 .addGap(18, 18, 18)
                 .addComponent(lblDescripcion)
-                .addContainerGap(176, Short.MAX_VALUE))
+                .addContainerGap(160, Short.MAX_VALUE))
         );
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
@@ -101,10 +101,10 @@ public class PnlInicio extends javax.swing.JPanel {
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JPanel PnlInicio;
+    private javax.swing.JLabel jLabel1;
     private javax.swing.JScrollPane jScrollPane1;
     private javax.swing.JTable jTable1;
     private javax.swing.JLabel lblBienvenida;
     private javax.swing.JLabel lblDescripcion;
-    private javax.swing.JLabel lblicono;
     // End of variables declaration//GEN-END:variables
 }

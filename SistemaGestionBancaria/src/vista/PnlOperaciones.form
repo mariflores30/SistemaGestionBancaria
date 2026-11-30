@@ -39,40 +39,33 @@
               <Group type="102" attributes="0">
                   <Group type="103" groupAlignment="0" attributes="0">
                       <Group type="102" attributes="0">
+                          <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
                           <Group type="103" groupAlignment="0" attributes="0">
                               <Group type="102" attributes="0">
-                                  <EmptySpace max="-2" attributes="0"/>
-                                  <Component id="lblTitulo" min="-2" pref="267" max="-2" attributes="0"/>
-                              </Group>
-                              <Group type="102" alignment="0" attributes="0">
-                                  <EmptySpace min="-2" pref="16" max="-2" attributes="0"/>
+                                  <EmptySpace min="-2" pref="5" max="-2" attributes="0"/>
                                   <Group type="103" groupAlignment="0" attributes="0">
-                                      <Group type="102" attributes="0">
-                                          <EmptySpace min="-2" pref="5" max="-2" attributes="0"/>
-                                          <Group type="103" groupAlignment="0" attributes="0">
-                                              <Component id="cmbCuentaOrigen" min="-2" pref="368" max="-2" attributes="0"/>
-                                              <Component id="cmbTipoOperacion" alignment="0" min="-2" pref="368" max="-2" attributes="0"/>
-                                              <Component id="lblTipo" alignment="0" min="-2" pref="194" max="-2" attributes="0"/>
-                                              <Component id="lblOrigen" alignment="0" min="-2" pref="161" max="-2" attributes="0"/>
-                                              <Component id="chkSimularError" alignment="0" min="-2" max="-2" attributes="0"/>
-                                          </Group>
-                                          <EmptySpace min="-2" pref="30" max="-2" attributes="0"/>
-                                          <Group type="103" groupAlignment="0" attributes="0">
-                                              <Component id="cmbCuentaDestino" min="-2" pref="377" max="-2" attributes="0"/>
-                                              <Component id="lblMonto" min="-2" pref="194" max="-2" attributes="0"/>
-                                              <Component id="lblDestino" min="-2" pref="161" max="-2" attributes="0"/>
-                                              <Component id="txtMonto" alignment="0" min="-2" pref="377" max="-2" attributes="0"/>
-                                          </Group>
-                                      </Group>
-                                      <Component id="lblSolicitudes" min="-2" max="-2" attributes="0"/>
-                                      <Group type="102" alignment="0" attributes="0">
-                                          <Component id="btnEjecutar" min="-2" max="-2" attributes="0"/>
-                                          <EmptySpace type="unrelated" max="-2" attributes="0"/>
-                                          <Component id="btnAgregarSolicitud" min="-2" pref="168" max="-2" attributes="0"/>
-                                          <EmptySpace type="unrelated" max="-2" attributes="0"/>
-                                          <Component id="btnLimpiar" min="-2" pref="167" max="-2" attributes="0"/>
-                                      </Group>
+                                      <Component id="cmbCuentaOrigen" min="-2" pref="368" max="-2" attributes="0"/>
+                                      <Component id="cmbTipoOperacion" alignment="0" min="-2" pref="368" max="-2" attributes="0"/>
+                                      <Component id="lblTipo" alignment="0" min="-2" pref="194" max="-2" attributes="0"/>
+                                      <Component id="lblOrigen" alignment="0" min="-2" pref="161" max="-2" attributes="0"/>
+                                      <Component id="chkSimularError" alignment="0" min="-2" max="-2" attributes="0"/>
+                                      <Component id="lblTitulo" alignment="0" min="-2" pref="267" max="-2" attributes="0"/>
                                   </Group>
+                                  <EmptySpace min="-2" pref="30" max="-2" attributes="0"/>
+                                  <Group type="103" groupAlignment="0" attributes="0">
+                                      <Component id="cmbCuentaDestino" min="-2" pref="377" max="-2" attributes="0"/>
+                                      <Component id="lblMonto" min="-2" pref="194" max="-2" attributes="0"/>
+                                      <Component id="lblDestino" min="-2" pref="161" max="-2" attributes="0"/>
+                                      <Component id="txtMonto" alignment="0" min="-2" pref="377" max="-2" attributes="0"/>
+                                  </Group>
+                              </Group>
+                              <Component id="lblSolicitudes" min="-2" max="-2" attributes="0"/>
+                              <Group type="102" alignment="0" attributes="0">
+                                  <Component id="btnEjecutar" min="-2" max="-2" attributes="0"/>
+                                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                                  <Component id="btnAgregarSolicitud" min="-2" pref="168" max="-2" attributes="0"/>
+                                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
+                                  <Component id="btnLimpiar" min="-2" pref="167" max="-2" attributes="0"/>
                               </Group>
                           </Group>
                           <EmptySpace min="0" pref="12" max="32767" attributes="0"/>
@@ -98,9 +91,9 @@
         <DimensionLayout dim="1">
           <Group type="103" groupAlignment="0" attributes="0">
               <Group type="102" alignment="0" attributes="0">
-                  <EmptySpace min="-2" pref="18" max="-2" attributes="0"/>
+                  <EmptySpace min="-2" pref="24" max="-2" attributes="0"/>
                   <Component id="lblTitulo" min="-2" pref="39" max="-2" attributes="0"/>
-                  <EmptySpace type="separate" max="-2" attributes="0"/>
+                  <EmptySpace type="unrelated" max="-2" attributes="0"/>
                   <Group type="103" groupAlignment="3" attributes="0">
                       <Component id="lblTipo" alignment="3" min="-2" max="-2" attributes="0"/>
                       <Component id="lblMonto" alignment="3" min="-2" max="-2" attributes="0"/>
