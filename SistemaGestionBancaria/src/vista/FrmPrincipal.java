@@ -72,6 +72,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
         btnInicio.setBackground(new java.awt.Color(52, 88, 116));
         btnInicio.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnInicio.setForeground(new java.awt.Color(255, 255, 255));
+        btnInicio.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/inicio_24.png"))); // NOI18N
         btnInicio.setText("Inicio");
         btnInicio.addActionListener(this::btnInicioActionPerformed);
 
@@ -82,27 +83,32 @@ public class FrmPrincipal extends javax.swing.JFrame {
         btnCuentas.setBackground(new java.awt.Color(52, 88, 116));
         btnCuentas.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnCuentas.setForeground(new java.awt.Color(255, 255, 255));
+        btnCuentas.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/cuentas_24.png"))); // NOI18N
         btnCuentas.setText("Cuentas");
 
         btnOperaciones.setBackground(new java.awt.Color(52, 88, 116));
         btnOperaciones.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnOperaciones.setForeground(new java.awt.Color(255, 255, 255));
+        btnOperaciones.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/operaciones_24.png"))); // NOI18N
         btnOperaciones.setText("Operaciones");
         btnOperaciones.addActionListener(this::btnOperacionesActionPerformed);
 
         btnMovimientos.setBackground(new java.awt.Color(52, 88, 116));
         btnMovimientos.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnMovimientos.setForeground(new java.awt.Color(255, 255, 255));
+        btnMovimientos.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/movimientos_24.png"))); // NOI18N
         btnMovimientos.setText("Movimientos");
 
         btnSalir.setBackground(new java.awt.Color(163, 63, 73));
         btnSalir.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnSalir.setForeground(new java.awt.Color(255, 255, 255));
+        btnSalir.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/salir_24.png"))); // NOI18N
         btnSalir.setText("Salir");
 
         btnClientes.setBackground(new java.awt.Color(53, 88, 116));
         btnClientes.setFont(new java.awt.Font("Segoe UI", 1, 14)); // NOI18N
         btnClientes.setForeground(new java.awt.Color(255, 255, 255));
+        btnClientes.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/clientes_24.png"))); // NOI18N
         btnClientes.setText("Clientes");
 
         javax.swing.GroupLayout panelMenuLayout = new javax.swing.GroupLayout(panelMenu);

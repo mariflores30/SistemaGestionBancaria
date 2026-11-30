@@ -51,7 +51,7 @@ public class PnlOperaciones extends javax.swing.JPanel {
         lblTitulo.setBackground(new java.awt.Color(255, 255, 255));
         lblTitulo.setFont(new java.awt.Font("Tahoma", 1, 18)); // NOI18N
         lblTitulo.setForeground(new java.awt.Color(23, 54, 84));
-        lblTitulo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/operaciones_32.png"))); // NOI18N
+        lblTitulo.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/transferencia.png"))); // NOI18N
         lblTitulo.setText("Operaciones bancarias");
         lblTitulo.setOpaque(true);
 
@@ -108,7 +108,7 @@ public class PnlOperaciones extends javax.swing.JPanel {
         lblSolicitudes.setBackground(new java.awt.Color(255, 255, 255));
         lblSolicitudes.setFont(new java.awt.Font("Tahoma", 1, 14)); // NOI18N
         lblSolicitudes.setForeground(new java.awt.Color(23, 54, 84));
-        lblSolicitudes.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/procesar_24.png"))); // NOI18N
+        lblSolicitudes.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/deposito.png"))); // NOI18N
         lblSolicitudes.setText("\tProcesamiento automático de solicitudes");
         lblSolicitudes.setOpaque(true);
 
