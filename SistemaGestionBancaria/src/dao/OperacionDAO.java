@@ -16,8 +16,7 @@ import modelo.SolicitudOperacion;
 
 public class OperacionDAO {
 
-    private static final BigDecimal SALDO_MAXIMO =
-            new BigDecimal("9999999999999.99");
+    private static final BigDecimal SALDO_MAXIMO = new BigDecimal("9999999999999.99");
 
     // esto procesa una operacino normalo
     public void procesarOperacion(SolicitudOperacion solicitud)throws SQLException { 
