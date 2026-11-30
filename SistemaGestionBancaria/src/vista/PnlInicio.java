@@ -26,19 +26,85 @@ public class PnlInicio extends javax.swing.JPanel {
     // <editor-fold defaultstate="collapsed" desc="Generated Code">//GEN-BEGIN:initComponents
     private void initComponents() {
 
+        jScrollPane1 = new javax.swing.JScrollPane();
+        jTable1 = new javax.swing.JTable();
+        PnlInicio = new javax.swing.JPanel();
+        lblBienvenida = new javax.swing.JLabel();
+        lblDescripcion = new javax.swing.JLabel();
+        lblicono = new javax.swing.JLabel();
+
+        jTable1.setModel(new javax.swing.table.DefaultTableModel(
+            new Object [][] {
+                {null, null, null, null},
+                {null, null, null, null},
+                {null, null, null, null},
+                {null, null, null, null}
+            },
+            new String [] {
+                "Title 1", "Title 2", "Title 3", "Title 4"
+            }
+        ));
+        jScrollPane1.setViewportView(jTable1);
+
+        PnlInicio.setBackground(new java.awt.Color(255, 255, 255));
+
+        lblBienvenida.setBackground(new java.awt.Color(255, 255, 255));
+        lblBienvenida.setFont(new java.awt.Font("Tahoma", 1, 24)); // NOI18N
+        lblBienvenida.setForeground(new java.awt.Color(32, 62, 94));
+        lblBienvenida.setText("Bienvenido al sistema");
+
+        lblDescripcion.setFont(new java.awt.Font("Segoe UI", 3, 14)); // NOI18N
+        lblDescripcion.setForeground(new java.awt.Color(100, 116, 139));
+        lblDescripcion.setText("Seleccione un módulo para comenzar");
+
+        lblicono.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/banco_90.png"))); // NOI18N
+
+        javax.swing.GroupLayout PnlInicioLayout = new javax.swing.GroupLayout(PnlInicio);
+        PnlInicio.setLayout(PnlInicioLayout);
+        PnlInicioLayout.setHorizontalGroup(
+            PnlInicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(PnlInicioLayout.createSequentialGroup()
+                .addGap(180, 180, 180)
+                .addGroup(PnlInicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
+                    .addComponent(lblBienvenida, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                    .addComponent(lblDescripcion, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
+                .addContainerGap(167, Short.MAX_VALUE))
+            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, PnlInicioLayout.createSequentialGroup()
+                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
+                .addComponent(lblicono)
+                .addGap(252, 252, 252))
+        );
+        PnlInicioLayout.setVerticalGroup(
+            PnlInicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
+            .addGroup(PnlInicioLayout.createSequentialGroup()
+                .addGap(42, 42, 42)
+                .addComponent(lblicono)
+                .addGap(18, 18, 18)
+                .addComponent(lblBienvenida)
+                .addGap(18, 18, 18)
+                .addComponent(lblDescripcion)
+                .addContainerGap(176, Short.MAX_VALUE))
+        );
+
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
         layout.setHorizontalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 400, Short.MAX_VALUE)
+            .addComponent(PnlInicio, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
         layout.setVerticalGroup(
             layout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGap(0, 300, Short.MAX_VALUE)
+            .addComponent(PnlInicio, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
         );
     }// </editor-fold>//GEN-END:initComponents
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
+    private javax.swing.JPanel PnlInicio;
+    private javax.swing.JScrollPane jScrollPane1;
+    private javax.swing.JTable jTable1;
+    private javax.swing.JLabel lblBienvenida;
+    private javax.swing.JLabel lblDescripcion;
+    private javax.swing.JLabel lblicono;
     // End of variables declaration//GEN-END:variables
 }
