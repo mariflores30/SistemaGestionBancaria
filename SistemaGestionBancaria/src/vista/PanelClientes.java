@@ -3,7 +3,10 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JPanel.java to edit this template
  */
 package vista;
-
+import java.util.ArrayList;
+import javax.swing.JOptionPane;
+import javax.swing.table.DefaultTableModel;
+import modelo.Cliente;
 /**
  *
  * @author UTN
@@ -16,7 +19,98 @@ public class PanelClientes extends javax.swing.JPanel {
     public PanelClientes() {
         initComponents();
     }
+    public javax.swing.JButton getBtnRegistrar() {
+    return btnRegistrar;
+}
 
+public javax.swing.JButton getBtnModificar() {
+    return btnModificar;
+}
+
+public javax.swing.JButton getBtnEliminar() {
+    return btnEliminar;
+}
+
+public javax.swing.JButton getBtnLimpiar() {
+    return btnLimpiar;
+}
+
+public javax.swing.JButton getBtnBuscar() {
+    return btnBuscar;
+}
+
+public javax.swing.JTextField getTxtBuscar() {
+    return txtBuscar;
+}
+
+public javax.swing.JTextField getTxtIdentificacion() {
+    return txtIdentificacion1;
+}
+
+public javax.swing.JTextField getTxtNombre() {
+    return txtNombre;
+}
+
+public javax.swing.JTextField getTxtTelefono() {
+    return txtTelefono;
+}
+
+public javax.swing.JTextField getTxtCorreo() {
+    return txtCorreo;
+}
+
+public javax.swing.JTable getTblClientes() {
+    return tblClientes;
+}
+public void mostrarClientes(ArrayList<Cliente> clientes) {
+
+    DefaultTableModel modelo =
+            (DefaultTableModel) tblClientes.getModel();
+
+    modelo.setRowCount(0);
+
+    for (Cliente cliente : clientes) {
+
+        modelo.addRow(new Object[]{
+            cliente.getIdentificacion(),
+            cliente.getNombre(),
+            cliente.getTelefono(),
+            cliente.getCorreo()
+        });
+    }
+}
+
+public void limpiarFormulario() {
+
+    txtIdentificacion1.setText("");
+    txtNombre.setText("");
+    txtTelefono.setText("");
+    txtCorreo.setText("");
+
+    tblClientes.clearSelection();
+}
+
+public void limpiarCampos() {
+
+    txtBuscar.setText("");
+    limpiarFormulario();
+}
+
+public void mostrarMensaje(String mensaje) {
+    JOptionPane.showMessageDialog(this, mensaje);
+}
+
+public boolean confirmarEliminacion(String mensaje) {
+
+    int opcion = JOptionPane.showConfirmDialog(
+            this,
+            mensaje,
+            "Confirmar eliminación",
+            JOptionPane.YES_NO_OPTION
+    );
+
+    return opcion == JOptionPane.YES_OPTION;
+}
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always

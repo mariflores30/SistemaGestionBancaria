@@ -93,15 +93,16 @@ public class PnlOperaciones extends javax.swing.JPanel {
         btnEjecutar.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
         btnEjecutar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/ejecutar_24.png"))); // NOI18N
         btnEjecutar.setText("Ejecutar operación");
+        btnEjecutar.addActionListener(this::btnEjecutarActionPerformed);
 
         btnAgregarSolicitud.setBackground(new java.awt.Color(52, 88, 116));
         btnAgregarSolicitud.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
-        btnAgregarSolicitud.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/agregar_solicitud_24.png"))); // NOI18N
+        btnAgregarSolicitud.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/agregar_solicitud_24.png"))); // NOI18N
         btnAgregarSolicitud.setText("Agregar solicitud");
 
         btnLimpiar.setBackground(new java.awt.Color(52, 88, 116));
         btnLimpiar.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
-        btnLimpiar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/limpiar_24.png"))); // NOI18N
+        btnLimpiar.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/limpiar_32.png"))); // NOI18N
         btnLimpiar.setText("Limpiar");
         btnLimpiar.addActionListener(this::btnLimpiarActionPerformed);
 
@@ -166,8 +167,9 @@ public class PnlOperaciones extends javax.swing.JPanel {
                                     .addComponent(txtMonto, javax.swing.GroupLayout.PREFERRED_SIZE, 377, javax.swing.GroupLayout.PREFERRED_SIZE)))
                             .addComponent(lblSolicitudes)
                             .addGroup(jPanel1Layout.createSequentialGroup()
+                                .addGap(11, 11, 11)
                                 .addComponent(btnEjecutar)
-                                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                                .addGap(18, 18, 18)
                                 .addComponent(btnAgregarSolicitud, javax.swing.GroupLayout.PREFERRED_SIZE, 168, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                                 .addComponent(btnLimpiar, javax.swing.GroupLayout.PREFERRED_SIZE, 167, javax.swing.GroupLayout.PREFERRED_SIZE)))
@@ -209,9 +211,9 @@ public class PnlOperaciones extends javax.swing.JPanel {
                 .addComponent(chkSimularError)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(btnEjecutar, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(btnAgregarSolicitud, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
-                    .addComponent(btnLimpiar, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE))
+                    .addComponent(btnLimpiar, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnEjecutar, javax.swing.GroupLayout.PREFERRED_SIZE, 34, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(33, 33, 33)
                 .addComponent(lblSolicitudes, javax.swing.GroupLayout.PREFERRED_SIZE, 39, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
@@ -242,6 +244,10 @@ public class PnlOperaciones extends javax.swing.JPanel {
     private void btnProcesarSolicitudesActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnProcesarSolicitudesActionPerformed
         // TODO add your handling code here:
     }//GEN-LAST:event_btnProcesarSolicitudesActionPerformed
+
+    private void btnEjecutarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnEjecutarActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnEjecutarActionPerformed
 
 
     // Variables declaration - do not modify//GEN-BEGIN:variables

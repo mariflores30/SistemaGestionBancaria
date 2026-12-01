@@ -3,12 +3,11 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package modelo;
-
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 public class Cuenta {
-
+private String nombreCliente;
     private int idCuenta;
     private int idCliente;
     private String numeroCuenta;
@@ -46,19 +45,25 @@ public class Cuenta {
     public LocalDateTime getFechaApertura() {
         return fechaApertura;
     }
+public String getEstado() {
+    return estado;
+}
 
-    public String getEstado() {
-        return estado;
-    }
+public String getNombreCliente() {
+    return nombreCliente;
+}
 
-    public void setSaldo(BigDecimal saldo) {
-        this.saldo = saldo;
-    }
+public void setSaldo(BigDecimal saldo) {
+    this.saldo = saldo;
+}
 
-    public void setEstado(String estado) {
-        this.estado = estado;
-    }
+public void setEstado(String estado) {
+    this.estado = estado;
+}
 
+public void setNombreCliente(String nombreCliente) {
+    this.nombreCliente = nombreCliente;
+}
     @Override
     public String toString() {
         return numeroCuenta + " - " + estado;
