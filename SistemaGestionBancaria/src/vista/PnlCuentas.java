@@ -3,7 +3,11 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JPanel.java to edit this template
  */
 package vista;
-
+import java.util.ArrayList;
+import javax.swing.JOptionPane;
+import javax.swing.table.DefaultTableModel;
+import modelo.Cliente;
+import modelo.Cuenta;
 /**
  *
  * @author maria
@@ -16,6 +20,63 @@ public class PnlCuentas extends javax.swing.JPanel {
     public PnlCuentas() {
         initComponents();
     }
+    public javax.swing.JButton getBtnCrearCuenta() {
+    return btnCrearCuenta;
+}
+
+public javax.swing.JButton getBtnCerrarCuenta() {
+    return btnCerrarCuenta;
+}
+
+public javax.swing.JComboBox<String> getCmbCliente() {
+    return cmbCliente;
+}
+
+public javax.swing.JTable getTblCuentas() {
+    return tblCuentas;
+}
+public void cargarClientes(ArrayList<Cliente> clientes) {
+
+    cmbCliente.removeAllItems();
+
+    cmbCliente.addItem("Todos los clientes");
+
+    for (Cliente cliente : clientes) {
+        cmbCliente.addItem(cliente.toString());
+    }
+}
+
+public void mostrarCuentas(ArrayList<Cuenta> cuentas) {
+    DefaultTableModel modelo =
+            (DefaultTableModel) tblCuentas.getModel();
+
+    modelo.setRowCount(0);
+
+    for (Cuenta cuenta : cuentas) {
+
+        modelo.addRow(new Object[]{
+            cuenta.getNumeroCuenta(),
+            cuenta.getNombreCliente(),
+            cuenta.getSaldo(),
+            cuenta.getFechaApertura().toLocalDate(),
+            cuenta.getEstado()
+        });
+    }
+}
+public void mostrarMensaje(String mensaje) {
+    JOptionPane.showMessageDialog(this, mensaje);
+}
+public boolean confirmarCierre(String mensaje) {
+
+    int opcion = JOptionPane.showConfirmDialog(
+            this,
+            mensaje,
+            "Confirmar cierre",
+            JOptionPane.YES_NO_OPTION
+    );
+
+    return opcion == JOptionPane.YES_OPTION;
+}
 
     /**
      * This method is called from within the constructor to initialize the form.
