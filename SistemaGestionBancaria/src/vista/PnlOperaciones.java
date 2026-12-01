@@ -43,7 +43,7 @@ public class PnlOperaciones extends javax.swing.JPanel {
         lblSolicitudes = new javax.swing.JLabel();
         scrollSolicitudes = new javax.swing.JScrollPane();
         tblSolicitudes = new javax.swing.JTable();
-        jButton2 = new javax.swing.JButton();
+        btnEliminarSolicitud = new javax.swing.JButton();
         btnProcesarSolicitudes = new javax.swing.JButton();
 
         jPanel1.setBackground(new java.awt.Color(255, 255, 255));
@@ -99,6 +99,7 @@ public class PnlOperaciones extends javax.swing.JPanel {
         btnAgregarSolicitud.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
         btnAgregarSolicitud.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/agregar_solicitud_24.png"))); // NOI18N
         btnAgregarSolicitud.setText("Agregar solicitud");
+        btnAgregarSolicitud.addActionListener(this::btnAgregarSolicitudActionPerformed);
 
         btnLimpiar.setBackground(new java.awt.Color(52, 88, 116));
         btnLimpiar.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
@@ -130,10 +131,10 @@ public class PnlOperaciones extends javax.swing.JPanel {
         tblSolicitudes.setGridColor(new java.awt.Color(220, 225, 230));
         scrollSolicitudes.setViewportView(tblSolicitudes);
 
-        jButton2.setBackground(new java.awt.Color(163, 63, 73));
-        jButton2.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
-        jButton2.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/eliminar_24.png"))); // NOI18N
-        jButton2.setText("Eliminar solicitud");
+        btnEliminarSolicitud.setBackground(new java.awt.Color(163, 63, 73));
+        btnEliminarSolicitud.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
+        btnEliminarSolicitud.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/eliminar_24.png"))); // NOI18N
+        btnEliminarSolicitud.setText("Eliminar solicitud");
 
         btnProcesarSolicitudes.setBackground(new java.awt.Color(52, 88, 116));
         btnProcesarSolicitudes.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
@@ -181,7 +182,7 @@ public class PnlOperaciones extends javax.swing.JPanel {
                                 .addGap(12, 12, 12)
                                 .addComponent(btnProcesarSolicitudes, javax.swing.GroupLayout.PREFERRED_SIZE, 186, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(18, 18, 18)
-                                .addComponent(jButton2, javax.swing.GroupLayout.PREFERRED_SIZE, 174, javax.swing.GroupLayout.PREFERRED_SIZE)
+                                .addComponent(btnEliminarSolicitud, javax.swing.GroupLayout.PREFERRED_SIZE, 174, javax.swing.GroupLayout.PREFERRED_SIZE)
                                 .addGap(0, 0, Short.MAX_VALUE))
                             .addComponent(scrollSolicitudes))))
                 .addContainerGap())
@@ -220,7 +221,7 @@ public class PnlOperaciones extends javax.swing.JPanel {
                 .addComponent(scrollSolicitudes, javax.swing.GroupLayout.PREFERRED_SIZE, 377, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addGap(18, 18, 18)
                 .addGroup(jPanel1Layout.createParallelGroup(javax.swing.GroupLayout.Alignment.BASELINE)
-                    .addComponent(jButton2, javax.swing.GroupLayout.PREFERRED_SIZE, 36, javax.swing.GroupLayout.PREFERRED_SIZE)
+                    .addComponent(btnEliminarSolicitud, javax.swing.GroupLayout.PREFERRED_SIZE, 36, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(btnProcesarSolicitudes, javax.swing.GroupLayout.PREFERRED_SIZE, 36, javax.swing.GroupLayout.PREFERRED_SIZE))
                 .addGap(15, 15, 15))
         );
@@ -249,17 +250,21 @@ public class PnlOperaciones extends javax.swing.JPanel {
         // TODO add your handling code here:
     }//GEN-LAST:event_btnEjecutarActionPerformed
 
+    private void btnAgregarSolicitudActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnAgregarSolicitudActionPerformed
+        // TODO add your handling code here:
+    }//GEN-LAST:event_btnAgregarSolicitudActionPerformed
+
 
     // Variables declaration - do not modify//GEN-BEGIN:variables
     private javax.swing.JButton btnAgregarSolicitud;
     private javax.swing.JButton btnEjecutar;
+    private javax.swing.JButton btnEliminarSolicitud;
     private javax.swing.JButton btnLimpiar;
     private javax.swing.JButton btnProcesarSolicitudes;
     private javax.swing.JCheckBox chkSimularError;
     private javax.swing.JComboBox<String> cmbCuentaDestino;
     private javax.swing.JComboBox<String> cmbCuentaOrigen;
     private javax.swing.JComboBox<String> cmbTipoOperacion;
-    private javax.swing.JButton jButton2;
     private javax.swing.JPanel jPanel1;
     private javax.swing.JLabel lblDestino;
     private javax.swing.JLabel lblMonto;
