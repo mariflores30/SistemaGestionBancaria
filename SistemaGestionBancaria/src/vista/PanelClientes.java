@@ -111,6 +111,12 @@ public boolean confirmarEliminacion(String mensaje) {
 
     return opcion == JOptionPane.YES_OPTION;
 }
+public void habilitarControles(boolean habilitar) {
+
+    btnRegistrar.setEnabled(habilitar);
+    btnModificar.setEnabled(habilitar);
+    btnEliminar.setEnabled(habilitar);
+}
     /**
      * This method is called from within the constructor to initialize the form.
      * WARNING: Do NOT modify this code. The content of this method is always

@@ -42,7 +42,7 @@ public class FrmPrincipal extends javax.swing.JFrame {
 
     new ControladorCliente(clientes);
     new ControladorCuenta(cuentas);
-    new ControladorOperacion(operaciones);
+    new ControladorOperacion(operaciones, clientes, cuentas);
     new ControladorMovimiento(movimientos);
 
     mostrarPanel("inicio");

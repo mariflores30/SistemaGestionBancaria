@@ -77,6 +77,11 @@ public boolean confirmarCierre(String mensaje) {
 
     return opcion == JOptionPane.YES_OPTION;
 }
+public void habilitarControles(boolean habilitar) {
+
+    btnCrearCuenta.setEnabled(habilitar);
+    btnCerrarCuenta.setEnabled(habilitar);
+}
 
     /**
      * This method is called from within the constructor to initialize the form.
