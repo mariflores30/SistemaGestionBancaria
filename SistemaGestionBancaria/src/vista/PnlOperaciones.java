@@ -3,6 +3,11 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JPanel.java to edit this template
  */
 package vista;
+import java.util.ArrayList;
+import javax.swing.JOptionPane;
+import javax.swing.table.DefaultTableModel;
+import modelo.Cuenta;
+import modelo.SolicitudOperacion;
 
 /**
  *
@@ -16,6 +21,188 @@ public class PnlOperaciones extends javax.swing.JPanel {
     public PnlOperaciones() {
         initComponents();
     }
+public javax.swing.JButton getBtnEjecutar() {
+    return btnEjecutar;
+}
+
+public javax.swing.JButton getBtnAgregarSolicitud() {
+    return btnAgregarSolicitud;
+}
+
+public javax.swing.JButton getBtnLimpiar() {
+    return btnLimpiar;
+}
+
+public javax.swing.JButton getBtnEliminarSolicitud() {
+    return btnEliminarSolicitud;
+}
+
+public javax.swing.JButton getBtnProcesarSolicitudes() {
+    return btnProcesarSolicitudes;
+}
+
+public javax.swing.JComboBox<String> getCmbTipoOperacion() {
+    return cmbTipoOperacion;
+}
+
+public javax.swing.JComboBox<String> getCmbCuentaOrigen() {
+    return cmbCuentaOrigen;
+}
+
+public javax.swing.JComboBox<String> getCmbCuentaDestino() {
+    return cmbCuentaDestino;
+}
+
+public javax.swing.JTextField getTxtMonto() {
+    return txtMonto;
+}
+
+public javax.swing.JCheckBox getChkSimularError() {
+    return chkSimularError;
+}
+
+public javax.swing.JTable getTblSolicitudes() {
+    return tblSolicitudes;
+}
+public void cargarTiposOperacion() {
+
+    cmbTipoOperacion.removeAllItems();
+
+    cmbTipoOperacion.addItem("DEPOSITO");
+    cmbTipoOperacion.addItem("RETIRO");
+    cmbTipoOperacion.addItem("TRANSFERENCIA");
+}
+public void cargarCuentas(ArrayList<Cuenta> cuentas) {
+
+    cmbCuentaOrigen.removeAllItems();
+    cmbCuentaDestino.removeAllItems();
+
+    cmbCuentaOrigen.addItem("Seleccione una cuenta");
+    cmbCuentaDestino.addItem("Seleccione una cuenta");
+
+    for (Cuenta cuenta : cuentas) {
+
+        cmbCuentaOrigen.addItem(cuenta.getNumeroCuenta());
+        cmbCuentaDestino.addItem(cuenta.getNumeroCuenta());
+    }
+}
+public void actualizarCamposOperacion(String tipo) {
+
+    boolean mostrarOrigen =
+            tipo.equals("RETIRO") || tipo.equals("TRANSFERENCIA");
+
+    boolean mostrarDestino =
+            tipo.equals("DEPOSITO") || tipo.equals("TRANSFERENCIA");
+
+    lblOrigen.setVisible(mostrarOrigen);
+    cmbCuentaOrigen.setVisible(mostrarOrigen);
+
+    lblDestino.setVisible(mostrarDestino);
+    cmbCuentaDestino.setVisible(mostrarDestino);
+
+    chkSimularError.setVisible(
+            tipo.equals("TRANSFERENCIA"));
+
+    if (!tipo.equals("TRANSFERENCIA")) {
+        chkSimularError.setSelected(false);
+    }
+
+    revalidate();
+    repaint();
+}
+public void mostrarSolicitudes(
+        ArrayList<SolicitudOperacion> solicitudes,
+        ArrayList<Cuenta> cuentas) {
+
+    DefaultTableModel modelo =
+            (DefaultTableModel) tblSolicitudes.getModel();
+
+    modelo.setColumnIdentifiers(new Object[]{
+        "ID", "Tipo", "Origen", "Destino",
+        "Monto", "Estado", "Resultado", "Hilo"
+    });
+
+    modelo.setRowCount(0);
+
+    for (SolicitudOperacion solicitud : solicitudes) {
+
+        modelo.addRow(new Object[]{
+            solicitud.getIdSolicitud(),
+            solicitud.getTipo(),
+            obtenerNumeroCuenta(
+                    solicitud.getCuentaOrigen(), cuentas),
+            obtenerNumeroCuenta(
+                    solicitud.getCuentaDestino(), cuentas),
+            "₡" + solicitud.getMonto().toPlainString(),
+            solicitud.getEstado(),
+            solicitud.getResultado(),
+            solicitud.getHilo()
+        });
+    }
+}
+
+private String obtenerNumeroCuenta(
+        Integer idCuenta, ArrayList<Cuenta> cuentas) {
+
+    if (idCuenta == null) {
+        return "-";
+    }
+
+    for (Cuenta cuenta : cuentas) {
+
+        if (cuenta.getIdCuenta() == idCuenta) {
+            return cuenta.getNumeroCuenta();
+        }
+    }
+
+    return idCuenta.toString();
+}
+public void limpiarFormulario() {
+
+    txtMonto.setText("");
+
+    if (cmbCuentaOrigen.getItemCount() > 0) {
+        cmbCuentaOrigen.setSelectedIndex(0);
+    }
+
+    if (cmbCuentaDestino.getItemCount() > 0) {
+        cmbCuentaDestino.setSelectedIndex(0);
+    }
+
+    chkSimularError.setSelected(false);
+}
+public void mostrarMensaje(String mensaje) {
+
+    JOptionPane.showMessageDialog(this, mensaje);
+}
+
+public boolean confirmarEliminacion(String mensaje) {
+
+    int opcion = JOptionPane.showConfirmDialog(
+            this,
+            mensaje,
+            "Confirmar eliminación",
+            JOptionPane.YES_NO_OPTION
+    );
+
+    return opcion == JOptionPane.YES_OPTION;
+}
+public void habilitarControles(boolean habilitar) {
+
+    cmbTipoOperacion.setEnabled(habilitar);
+    cmbCuentaOrigen.setEnabled(habilitar);
+    cmbCuentaDestino.setEnabled(habilitar);
+
+    txtMonto.setEnabled(habilitar);
+    chkSimularError.setEnabled(habilitar);
+
+    btnEjecutar.setEnabled(habilitar);
+    btnAgregarSolicitud.setEnabled(habilitar);
+    btnLimpiar.setEnabled(habilitar);
+    btnEliminarSolicitud.setEnabled(habilitar);
+    btnProcesarSolicitudes.setEnabled(habilitar);
+}
+
 
     /**
      * This method is called from within the constructor to initialize the form.
