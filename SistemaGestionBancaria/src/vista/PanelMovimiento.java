@@ -3,7 +3,11 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/GUIForms/JPanel.java to edit this template
  */
 package vista;
-
+import java.util.ArrayList;
+import java.time.format.DateTimeFormatter;
+import javax.swing.JOptionPane;
+import javax.swing.table.DefaultTableModel;
+import modelo.Movimiento;
 /**
  *
  * @author UTN
@@ -16,6 +20,48 @@ public class PanelMovimiento extends javax.swing.JPanel {
     public PanelMovimiento() {
         initComponents();
     }
+        public javax.swing.JButton getBtnConsultar() {
+    return btnConsultar;
+}
+public javax.swing.JButton getBtnMostrarTodos() {
+    return btnMostrarTodos;
+}
+
+public javax.swing.JTextField getTxtNumeroCuenta() {
+    return txtNumeroCuenta;
+}
+
+
+public void mostrarMovimientos(ArrayList<Movimiento> movimientos) {
+
+    DefaultTableModel modelo = new DefaultTableModel(
+            new Object[]{"ID","Fecha","Tipo","Cuenta origen","Cuenta destino","Monto","Estado","Detalle"
+            }, 0) {
+
+        @Override
+        public boolean isCellEditable(int fila, int columna) {
+            return false;
+        }
+    };
+    for (Movimiento movimiento : movimientos) {
+        String fecha = "";
+        if (movimiento.getFecha() != null) {
+            fecha = movimiento.getFecha().toString();
+        }
+
+        String origen = movimiento.getNumeroOrigen() == null
+                ? "---" : movimiento.getNumeroOrigen();
+        String destino = movimiento.getNumeroDestino() == null
+                ? "---" : movimiento.getNumeroDestino();
+        modelo.addRow(new Object[]{movimiento.getIdMovimiento(),fecha,movimiento.getTipo(),origen,destino,movimiento.getMonto(),movimiento.getEstado(),movimiento.getDetalle()
+        });
+    }
+
+    jTable1.setModel(modelo);
+}
+public void mostrarMensaje(String mensaje) {
+    JOptionPane.showMessageDialog(this, mensaje);
+}
 
     /**
      * This method is called from within the constructor to initialize the form.
