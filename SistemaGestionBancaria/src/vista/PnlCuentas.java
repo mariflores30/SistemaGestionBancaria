@@ -123,7 +123,7 @@ public boolean confirmarCierre(String mensaje) {
 
         btnCrearCuenta.setBackground(new java.awt.Color(53, 88, 116));
         btnCrearCuenta.setFont(new java.awt.Font("Segoe UI Black", 1, 12)); // NOI18N
-        btnCrearCuenta.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/crear_cuenta_32.png"))); // NOI18N
+        btnCrearCuenta.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/crear_cuenta_32.png"))); // NOI18N
         btnCrearCuenta.setText("Crear cuenta");
 
         btnCerrarCuenta.setBackground(new java.awt.Color(163, 63, 73));
@@ -173,8 +173,7 @@ public boolean confirmarCierre(String mensaje) {
         lblListadoCuentas.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/dinero_32.png"))); // NOI18N
         lblListadoCuentas.setText("Listado de cuentas");
 
-        tblCuentas.setBackground(new java.awt.Color(245, 248, 252));
-        tblCuentas.setBorder(javax.swing.BorderFactory.createLineBorder(new java.awt.Color(204, 204, 204)));
+        tblCuentas.setBackground(new java.awt.Color(255, 255, 255));
         tblCuentas.setFont(new java.awt.Font("Segoe UI", 0, 14)); // NOI18N
         tblCuentas.setModel(new javax.swing.table.DefaultTableModel(
             new Object [][] {
@@ -187,6 +186,7 @@ public boolean confirmarCierre(String mensaje) {
                 "Número de cuenta", "Propietario", "Saldo", "Fecha de apertura", "Estado"
             }
         ));
+        tblCuentas.setOpaque(false);
         scrollCuentas.setViewportView(tblCuentas);
 
         javax.swing.GroupLayout pnlFondoLayout = new javax.swing.GroupLayout(pnlFondo);

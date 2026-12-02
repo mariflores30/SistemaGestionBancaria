@@ -47,44 +47,21 @@ public class PnlInicio extends javax.swing.JPanel {
         jScrollPane1.setViewportView(jTable1);
 
         PnlInicio.setBackground(new java.awt.Color(255, 255, 255));
+        PnlInicio.setLayout(new org.netbeans.lib.awtextra.AbsoluteLayout());
 
         lblBienvenida.setBackground(new java.awt.Color(255, 255, 255));
-        lblBienvenida.setFont(new java.awt.Font("Tahoma", 1, 24)); // NOI18N
+        lblBienvenida.setFont(new java.awt.Font("Arial Black", 0, 36)); // NOI18N
         lblBienvenida.setForeground(new java.awt.Color(32, 62, 94));
         lblBienvenida.setText("Bienvenido al sistema");
+        PnlInicio.add(lblBienvenida, new org.netbeans.lib.awtextra.AbsoluteConstraints(200, 240, -1, -1));
 
-        lblDescripcion.setFont(new java.awt.Font("Segoe UI", 3, 14)); // NOI18N
+        lblDescripcion.setFont(new java.awt.Font("Segoe UI", 3, 18)); // NOI18N
         lblDescripcion.setForeground(new java.awt.Color(100, 116, 139));
         lblDescripcion.setText("Seleccione un módulo para comenzar");
+        PnlInicio.add(lblDescripcion, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 310, 330, -1));
 
-        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/banco_90.png"))); // NOI18N
-
-        javax.swing.GroupLayout PnlInicioLayout = new javax.swing.GroupLayout(PnlInicio);
-        PnlInicio.setLayout(PnlInicioLayout);
-        PnlInicioLayout.setHorizontalGroup(
-            PnlInicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(PnlInicioLayout.createSequentialGroup()
-                .addGap(180, 180, 180)
-                .addGroup(PnlInicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING, false)
-                    .addComponent(lblBienvenida, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                    .addComponent(lblDescripcion, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE))
-                .addContainerGap(167, Short.MAX_VALUE))
-            .addGroup(javax.swing.GroupLayout.Alignment.TRAILING, PnlInicioLayout.createSequentialGroup()
-                .addContainerGap(javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(jLabel1)
-                .addGap(255, 255, 255))
-        );
-        PnlInicioLayout.setVerticalGroup(
-            PnlInicioLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-            .addGroup(PnlInicioLayout.createSequentialGroup()
-                .addGap(70, 70, 70)
-                .addComponent(jLabel1)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(lblBienvenida)
-                .addGap(18, 18, 18)
-                .addComponent(lblDescripcion)
-                .addContainerGap(160, Short.MAX_VALUE))
-        );
+        jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/banco_128.png"))); // NOI18N
+        PnlInicio.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(340, 40, -1, -1));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);
