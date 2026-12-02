@@ -224,31 +224,41 @@ public class ControladorCliente {
 
     private boolean validarCampos() {
 
-        String identificacion =
-                vista.getTxtIdentificacion().getText().trim();
+    String identificacion =
+            vista.getTxtIdentificacion().getText().trim();
 
-        String nombre =
-                vista.getTxtNombre().getText().trim();
+    String nombre =
+            vista.getTxtNombre().getText().trim();
 
-        String telefono =
-                vista.getTxtTelefono().getText().trim();
+    String telefono =
+            vista.getTxtTelefono().getText().trim();
 
-        String correo =
-                vista.getTxtCorreo().getText().trim();
+    String correo =
+            vista.getTxtCorreo().getText().trim();
 
-        if (identificacion.equals("")
-                || nombre.equals("")
-                || telefono.equals("")
-                || correo.equals("")) {
+    if (identificacion.equals("")
+            || nombre.equals("")
+            || telefono.equals("")
+            || correo.equals("")) {
 
-            vista.mostrarMensaje(
-                    "Todos los campos son obligatorios.");
+        vista.mostrarMensaje(
+                "Todos los campos son obligatorios.");
 
-            return false;
-        }
-
-        return true;
+        return false;
     }
+
+    if (!correo.contains("@")
+            || !correo.contains(".")
+            || correo.contains(" ")) {
+
+        vista.mostrarMensaje(
+                "Ingrese un correo electrónico válido.");
+
+        return false;
+    }
+
+    return true;
+}
 
     private Cliente obtenerCliente() {
 
