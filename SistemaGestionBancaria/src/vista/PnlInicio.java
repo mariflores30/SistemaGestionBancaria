@@ -53,15 +53,15 @@ public class PnlInicio extends javax.swing.JPanel {
         lblBienvenida.setFont(new java.awt.Font("Arial Black", 0, 36)); // NOI18N
         lblBienvenida.setForeground(new java.awt.Color(32, 62, 94));
         lblBienvenida.setText("Bienvenido al sistema");
-        PnlInicio.add(lblBienvenida, new org.netbeans.lib.awtextra.AbsoluteConstraints(220, 240, -1, -1));
+        PnlInicio.add(lblBienvenida, new org.netbeans.lib.awtextra.AbsoluteConstraints(190, 240, -1, -1));
 
         lblDescripcion.setFont(new java.awt.Font("Segoe UI", 3, 18)); // NOI18N
         lblDescripcion.setForeground(new java.awt.Color(100, 116, 139));
         lblDescripcion.setText("Seleccione un módulo para comenzar");
-        PnlInicio.add(lblDescripcion, new org.netbeans.lib.awtextra.AbsoluteConstraints(260, 310, 330, -1));
+        PnlInicio.add(lblDescripcion, new org.netbeans.lib.awtextra.AbsoluteConstraints(240, 310, 330, -1));
 
         jLabel1.setIcon(new javax.swing.ImageIcon(getClass().getResource("/vista/recursos/logo_bcr_260px.png"))); // NOI18N
-        PnlInicio.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(290, 50, -1, 200));
+        PnlInicio.add(jLabel1, new org.netbeans.lib.awtextra.AbsoluteConstraints(250, 50, -1, 200));
 
         javax.swing.GroupLayout layout = new javax.swing.GroupLayout(this);
         this.setLayout(layout);

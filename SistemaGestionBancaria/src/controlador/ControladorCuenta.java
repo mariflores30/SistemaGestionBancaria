@@ -59,6 +59,10 @@ public class ControladorCuenta {
                     "Error al consultar clientes: " + e.getMessage());
         }
     }
+    public void actualizarDatos() {
+    cargarClientes();
+    cargarCuentas(0);
+}
 
     private void cargarCuentas(int idCliente) {
 

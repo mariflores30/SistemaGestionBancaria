@@ -170,6 +170,11 @@ public class ControladorOperacion {
             vista.mostrarMensaje(e.getMessage());
         }
     }
+   
+    public void actualizarCuentas() {
+    cargarCuentas();
+    actualizarTabla();
+}
     private void agregarSolicitud() {
         if (vista.getChkSimularError().isSelected()) {
             vista.mostrarMensaje(

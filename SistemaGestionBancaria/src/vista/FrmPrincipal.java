@@ -14,7 +14,8 @@ import controlador.ControladorMovimiento;
  * @author maria
  */
 public class FrmPrincipal extends javax.swing.JFrame {
-    
+    private ControladorCuenta controladorCuenta;
+private ControladorOperacion controladorOperacion;
     private static final java.util.logging.Logger logger = java.util.logging.Logger.getLogger(FrmPrincipal.class.getName());
 
     /**
@@ -41,8 +42,8 @@ public class FrmPrincipal extends javax.swing.JFrame {
     panelContenido.add(movimientos, "movimientos");
 
     new ControladorCliente(clientes);
-    new ControladorCuenta(cuentas);
-    new ControladorOperacion(operaciones, clientes, cuentas);
+    controladorCuenta = new ControladorCuenta(cuentas);
+controladorOperacion = new ControladorOperacion(operaciones, clientes, cuentas);
     new ControladorMovimiento(movimientos);
 
     mostrarPanel("inicio");
@@ -235,7 +236,8 @@ private void mostrarPanel(String nombre) {
     }//GEN-LAST:event_btnInicioActionPerformed
 
     private void btnOperacionesActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnOperacionesActionPerformed
-         mostrarPanel("operaciones");
+          controladorOperacion.actualizarCuentas();
+    mostrarPanel("operaciones");
     }//GEN-LAST:event_btnOperacionesActionPerformed
 
     private void btnClientesActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnClientesActionPerformed
@@ -243,7 +245,8 @@ private void mostrarPanel(String nombre) {
     }//GEN-LAST:event_btnClientesActionPerformed
 
     private void btnCuentasActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnCuentasActionPerformed
-       mostrarPanel("cuentas");
+       controladorCuenta.actualizarDatos();
+    mostrarPanel("cuentas");
     }//GEN-LAST:event_btnCuentasActionPerformed
 
     private void btnMovimientosActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnMovimientosActionPerformed
