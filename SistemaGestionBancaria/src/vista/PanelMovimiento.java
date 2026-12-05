@@ -148,7 +148,7 @@ public void mostrarMensaje(String mensaje) {
                                 .addContainerGap()
                                 .addComponent(lblListadoMovimiento)))
                         .addGap(0, 0, Short.MAX_VALUE))
-                    .addComponent(scrollMovimiento, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, 650, Short.MAX_VALUE))
+                    .addComponent(scrollMovimiento, javax.swing.GroupLayout.Alignment.TRAILING, javax.swing.GroupLayout.DEFAULT_SIZE, 668, Short.MAX_VALUE))
                 .addContainerGap())
         );
         jPanel1Layout.setVerticalGroup(
